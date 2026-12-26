@@ -1,0 +1,27 @@
+{
+  "name": "シャシンバランス｜写真の写り方のかたより確認",
+  "short_name": "シャシンバランス",
+  "description": "写真を読みこむ（端末の中で小さくして保存、外に送りません）→ 写っている子を名簿からタップ。行事（運動会・修学旅行…）や使いみち（学級通信・アルバム・スライド）のタグもつけられます。一人ずつの枚数（全体・行事ごと・「使う」にした写真だけ）を",
+  "id": "/shashin-balance/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
